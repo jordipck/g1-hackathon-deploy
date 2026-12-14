@@ -1,0 +1,14 @@
+# Street 3302 release files stay inside the authorized review group. Never commit them.
+policy.onnx
+*.onnx
+interface.json
+*.zip
+*.zip.sha256
+*.mp4
+*.mov
+Deployment-Guide.pdf
+Practice-results.csv
+street-3302/
+__pycache__/
+*.pyc
+MUJOCO_LOG.TXT
